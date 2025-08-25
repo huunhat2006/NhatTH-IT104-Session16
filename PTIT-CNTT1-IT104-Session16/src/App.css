@@ -1,0 +1,21 @@
+body {
+  background-color: white;
+  display: flex;
+  align-items: start;
+  padding-left: 10px;
+}
+
+
+.baitap {
+  width: 100%;
+  background-color: white;
+  color: black;
+}
+
+/* .bai1,
+.bai2,
+.bai3,
+.bai4 {
+  border: 1px solid red;
+  padding: 10px;
+} */

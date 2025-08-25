@@ -1,0 +1,23 @@
+.product-cardbai7 {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 280px;
+  text-align: center;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.product-cardbai7 img {
+  width: 100%;
+  height: auto;
+}
+
+.product-cardbai7 button {
+  margin-top: 10px;
+  background-color: #2a6be3;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

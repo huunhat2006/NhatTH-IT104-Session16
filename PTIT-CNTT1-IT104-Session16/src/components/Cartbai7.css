@@ -1,0 +1,16 @@
+.cartbai7 {
+  position: absolute;
+  top: 1670px;
+  right: 20px;
+  width: 300px;
+  background-color: black;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.total {
+  text-align: right;
+  margin-top: 10px;
+  font-weight: bold;
+}
